@@ -6,7 +6,7 @@ import io.cucumber.junit.CucumberOptions;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-			features = {".//Features/CalculatorWorkflow.feature"},
+			features = {".//Features/HealthInsurance.feature"},
 			glue = {"stepDefinitions", "hooks"}
 //			dryRun = false,
 //			monochrome = true,
