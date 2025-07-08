@@ -26,6 +26,18 @@ public class FinancialCalculatorPage extends BasePage{
 		return title;
 	}
 	
+	public String verifyPageTitle(String expectedTitle) {
+		boolean status = getPageTitle().equals(expectedTitle);
+		String result = "";
+		if(status)
+			result = "PASS";
+		else
+			result = "FAIL";
+		System.out.println("Page title status: "+result);
+		return result;
+		
+	}
+	
 	public int getCountOfCalculators() {
 		int totalCalculators = calculatorsList.size();
 		System.out.println("Total number of calculators :"+totalCalculators);

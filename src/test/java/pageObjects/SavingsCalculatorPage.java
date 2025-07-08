@@ -80,8 +80,11 @@ public class SavingsCalculatorPage extends BasePage {
 		System.out.println("Clicked Calulate Button");
 	}
 	
-	public boolean isResultDisplayed() {
-		return resultMonth.isDisplayed();
+	public String isResultDisplayed() {
+		if(resultMonth.isDisplayed())
+			return "PASS";
+		else
+			return "FAIL";
 	}
 	
 	public String getResult() {

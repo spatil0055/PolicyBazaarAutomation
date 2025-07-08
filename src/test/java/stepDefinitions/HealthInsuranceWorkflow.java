@@ -9,6 +9,7 @@ import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObjects.HomePage;
+import utilities.ExcelUtil;
 
 public class HealthInsuranceWorkflow {
 	
@@ -31,14 +32,17 @@ public class HealthInsuranceWorkflow {
 	public void user_retrieve_all_menu_items_under_health_insurance_and_print_count() {
 	    //get total number of health Insurance
 		int totalOptions = homePageObject.getCountOfHealthInsuranceOptions();
-		
+		ExcelUtil.writeDataIntoExcel("HealthInsurance", 1, 0, String.valueOf(totalOptions));
 	}
 
 	@Then("user display the list of menu items")
 	public void user_display_the_list_of_menu_items() {
 	    //get list of health Insurance options
 		List<String> healthInsuranceOptions = homePageObject.getHealthInsuranceOptionsList();
-		
+		int r=1;
+		for(String option: healthInsuranceOptions) {
+			ExcelUtil.writeDataIntoExcel("HealthInsurance", r++, 1, option);
+		}
 	}
 
 }

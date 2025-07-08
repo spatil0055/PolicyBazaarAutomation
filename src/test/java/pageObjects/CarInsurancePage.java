@@ -77,12 +77,15 @@ public class CarInsurancePage extends BasePage {
 		System.out.println(mobileNumber+" is passed in mobile number field");
 	}
 	
-	public boolean validateErrorMessage() {
+	public String validateErrorMessage() {
 		String expectedError = "Enter a valid mobile number";
 		String actualError = errMsg.getText();
-		boolean status = actualError.equals(expectedError);
-		System.out.println("Error validations: "+status);
-		return status;
+		if(actualError.equals(expectedError)) {
+			System.out.println("Error validations: PASS");
+			return "PASS";
+		}
+		System.out.println("Error validations: FAIL");
+		return "FAIL";
 	}
 	
 	public String getErrorMsg() {
