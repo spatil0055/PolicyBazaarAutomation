@@ -7,9 +7,10 @@ import io.cucumber.testng.CucumberOptions;
 
 //@RunWith(Cucumber.class)
 @CucumberOptions(
-
-			features = {
-					".//Features/HealthInsurance.feature"},
+			//".//Features/CalculatorWorkflow.feature",".//Features/ContactUsPage.feature",".//Features/HealthInsurance.feature"
+		//".//Features/PolicyBazaarPartners.feature",
+			features = {".//Features/CarInsurance.feature",".//Features/CalculatorWorkflow.feature",".//Features/ContactUsPage.feature",".//Features/HealthInsurance.feature",
+					".//Features/PolicyBazaarPartners.feature"},
 			glue = {"stepDefinitions", "hooks"},
 			plugin = {"pretty","io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"}
 //			dryRun = false,

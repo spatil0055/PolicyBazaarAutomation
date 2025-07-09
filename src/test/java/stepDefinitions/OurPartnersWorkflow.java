@@ -10,11 +10,11 @@ import pageObjects.HomePage;
 
 public class OurPartnersWorkflow {
 	
-	HomePage homePageObject;
+	HomePage homePageObject = new HomePage(BaseClass.getDriver());
 	
 	@When("user scroll to the Our Partners section")
 	public void user_scroll_to_the_section() {
-	   homePageObject=new HomePage(BaseClass.getDriver());
+	   
 		homePageObject.navigateToOurPartners();
 	}
 

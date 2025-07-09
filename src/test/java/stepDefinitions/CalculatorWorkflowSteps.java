@@ -15,17 +15,10 @@ import utilities.ExcelUtil;
 
 public class CalculatorWorkflowSteps {
 
-	HomePage homePageObject;
 	FinancialCalculatorPage calculatorPageObject;
 	SavingsCalculatorPage savingPageObject;
-
-	@Given("user navigate to the Policybazaar homepage")
-	public void navigateToHomePage() {
-		homePageObject = new HomePage(BaseClass.getDriver());
-		System.out.println("-----------------------------");
-		System.out.println("Home page is opened.");
-	}
-
+	HomePage homePageObject = new HomePage(BaseClass.getDriver());
+	
 	@When("user click on the View All Calculators link")
 	public void clickOnViewAllCalculators() {
 		BaseClass.getLogger().info("Goto my Calculator section-->Click on View all Calculators.");

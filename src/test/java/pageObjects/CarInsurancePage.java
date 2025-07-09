@@ -12,7 +12,7 @@ public class CarInsurancePage extends BasePage {
 		super(driver);
 	}
 	
-	@FindBy(xpath="//div[contains(@class,'fontNormal')]/span/span")
+	@FindBy(xpath="//*[@class='contentBox ']/div/div[3]/div/span[1]")
 	WebElement clickHere;
 	
 	@FindBy(xpath="//div[@class='dropdown']/input")

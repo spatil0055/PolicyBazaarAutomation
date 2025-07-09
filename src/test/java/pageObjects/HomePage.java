@@ -48,7 +48,7 @@ public class HomePage extends BasePage {
 	}
 
 	public void clickCarInsurance() {
-		carInsurance.click();
+		js.executeScript("arguments[0].click()", carInsurance);
 		System.out.println("Clicked on Car Insurance.");
 	}
 

@@ -10,17 +10,7 @@ import pageObjects.HomePage;
 import utilities.ExcelUtil;
 
 public class HealthInsuranceWorkflow {
-	
-	HomePage homePageObject;
-	
-	@Given("user navigate to the PolicyBazaar homepage")
-	public void user_navigate_to_the_policy_bazaar_homepage() {
-		BaseClass.getLogger().info("Got to Health Insurance menu --> retrive the insurance options");
-	    homePageObject = new HomePage(BaseClass.getDriver());
-	    System.out.println("-----------------------------");	    
-	    System.out.println("Policy Bazar home page opened");
-	}
-
+	HomePage homePageObject = new HomePage(BaseClass.getDriver());
 	@When("user hover over the Health Insurance menu")
 	public void user_hover_over_the_health_insurance_menu() {
 	    //hover to health insurance options

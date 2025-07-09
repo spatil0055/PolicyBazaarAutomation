@@ -1,7 +1,7 @@
 Feature: Explore and Use Calculators on Policybazaar
 
   Scenario: Retrieve and use Savings Calculator
-    Given user navigate to the Policybazaar homepage
+#    Given user navigate to the Policybazaar homepage
     When user click on the View All Calculators link
     Then user should be redirected to the Financial Tools and Calculators page
 				

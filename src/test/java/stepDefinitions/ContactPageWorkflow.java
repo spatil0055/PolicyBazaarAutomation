@@ -14,15 +14,9 @@ import pageObjects.HomePage;
 
 public class ContactPageWorkflow {
 
-    HomePage homePageObject;
+    
     ContactPage contactPageObject;
-   
-
-    @Given("user navigates to the Policybazaar homepage")
-    public void user_navigates_to_the_policybazaar_homepage() {
-        homePageObject = new HomePage(BaseClass.getDriver());
-        System.out.println("Navigated to Policybazaar homepage.");
-    }
+    HomePage homePageObject = new HomePage(BaseClass.getDriver());
 
     @When("user scrolls down to the bottom of the page")
     public void user_scrolls_down_to_the_bottom_of_the_page() {
@@ -31,7 +25,7 @@ public class ContactPageWorkflow {
     }
     @When("user clicks on the Contact Us link using Actions")
     public void user_clicks_on_the_contact_us_link_using_actions() {
-        homePageObject.navigateToContactPage(); 
+    	homePageObject.navigateToContactPage(); 
         
     }
 
@@ -41,10 +35,10 @@ public class ContactPageWorkflow {
     	System.out.println("User is on Contact Us page.");
     }
 
-    @Then("the page title should contain {title}")
-    public void the_page_title_should_contain_contact_details(String title) {
+    @Then("the page title should contain {string}")
+    public void the_page_title_should_contain_contact_details(String string) {
     	String actualTitle = contactPageObject.getContactPageTitle();
-    	String status = contactPageObject.validateContactPageTitle(title);
+    	String status = contactPageObject.validateContactPageTitle(string);
     	System.out.println("Validation of contach page title: "+status);
     }
     
