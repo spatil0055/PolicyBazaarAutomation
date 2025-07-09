@@ -12,19 +12,20 @@ import utilities.ExcelUtil;
 import utilities.JsonReader;
 import utilities.ScreenShot;
 
-public class CarInsuranceWorkflow {
+public class CarInsuranceWorkflow  {
 	
-	HomePage homePageObject;
+	
 	CarInsurancePage carInsuranceObject;
 	String[] carData = JsonReader.getCarData();
+//	HomePage homePageObject = new HomePage(BaseClass.getDriver());
 	
 	@Given("User navigate to the PolicyBazaar car insurance page")
 	public void user_navigate_to_the_policy_bazaar_car_insurance_page() {
 		BaseClass.getLogger().info("Got to products section --> click on Car Insurance");
-		homePageObject = new HomePage(BaseClass.getDriver());
+		
 		System.out.println("-----------------------------");
 		System.out.println("Home page is opened.");
-	    homePageObject.clickCarInsurance();
+	    BaseStep.homePageObject.clickCarInsurance();
 		
 	}
 

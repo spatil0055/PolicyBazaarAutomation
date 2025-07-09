@@ -11,6 +11,7 @@ import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.Platform;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.remote.DesiredCapabilities;
@@ -73,6 +74,8 @@ public class BaseClass {
 				switch(browser.toLowerCase()) 
 				{
 				case "chrome":
+					ChromeOptions options = new ChromeOptions();
+					options.addArguments("--disable-notifications");
 			        driver=new ChromeDriver();
 			        break;
 			    case "edge":

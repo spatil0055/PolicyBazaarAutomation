@@ -16,4 +16,6 @@ public class BasePage {
 		action = new Actions(driver);
 		js = (JavascriptExecutor) driver;
 	}
+	
+
 }
