@@ -2,12 +2,12 @@ package hooks;
 
 import java.util.Properties;
 
-import org.openqa.selenium.OutputType;
-import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
+import org.testng.Reporter;
 
 import factory.BaseClass;
-import io.cucumber.java.*;
+import io.cucumber.java.After;
+import io.cucumber.java.Before;
 
 public class Hooks {
 	WebDriver driver;
@@ -15,8 +15,9 @@ public class Hooks {
 
 	@Before
 	public void setup() throws Exception {
-
-		driver = BaseClass.initilizeBrowser();
+		String browser = Reporter.getCurrentTestResult().getTestContext().getCurrentXmlTest().getParameter("browser");
+		System.out.println("--------------"+browser);
+		driver = BaseClass.initilizeBrowser(browser);
 		properties = BaseClass.getProperties();
 
 		String baseUrl = properties.getProperty("appURL");

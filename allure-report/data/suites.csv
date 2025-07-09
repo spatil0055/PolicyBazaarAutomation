@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","10122","Retrieve Health Insurance menu items","","Tue Jul 08 18:43:48 IST 2025","passed","Tue Jul 08 18:43:59 IST 2025","","Get the Health Insurance List","Retrieve Health Insurance menu items",""
+"","14095","Get the car Insurance Error message with Invalid phone number or Email","","Tue Jul 08 18:43:34 IST 2025","passed","Tue Jul 08 18:43:48 IST 2025","","PolicyBazar Car Insurance","Get the car Insurance Error message with Invalid phone number or Email",""
+"","25214","Retrieve and use Savings Calculator","","Tue Jul 08 18:43:09 IST 2025","passed","Tue Jul 08 18:43:34 IST 2025","","Explore and Use Calculators on Policybazaar","Retrieve and use Savings Calculator",""

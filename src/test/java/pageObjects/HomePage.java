@@ -26,6 +26,7 @@ public class HomePage extends BasePage {
 
 	@FindBy(xpath = "//div[@class='ruby-menu-demo-header ']/div/ul/li[2]/a")
 	WebElement healthInsurance;
+<<<<<<< HEAD
 
 	@FindBy(xpath = "//div[@class='ruby-col-3 hidden-md'][2]/ul/li")
 	List<WebElement> healthOptions;
@@ -39,6 +40,12 @@ public class HomePage extends BasePage {
 	@FindBy(xpath = "//section[@class='ourpartner']/div/div/div/div/div[2]/a")
 	List<WebElement> PartnerList;
 
+=======
+	
+	@FindBy(xpath="//div[@class='ruby-row']/div[3]/ul/li")
+	List<WebElement> healthOptions; 
+	
+>>>>>>> f00bec9d086d179fcbe1cae0e0eed6f3e8d70f15
 	public void clickViewAllCalculators() {
 		js.executeScript("arguments[0].scrollIntoView(true);", viewAllCalculators);
 		js.executeScript("arguments[0].click()", viewAllCalculators);

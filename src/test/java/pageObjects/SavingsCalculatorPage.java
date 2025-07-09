@@ -5,7 +5,6 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.ui.Select;
 
-import utilities.WaitUtils;
 
 public class SavingsCalculatorPage extends BasePage {
 
@@ -80,8 +79,11 @@ public class SavingsCalculatorPage extends BasePage {
 		System.out.println("Clicked Calulate Button");
 	}
 	
-	public boolean isResultDisplayed() {
-		return resultMonth.isDisplayed();
+	public String isResultDisplayed() {
+		if(resultMonth.isDisplayed())
+			return "PASS";
+		else
+			return "FAIL";
 	}
 	
 	public String getResult() {
