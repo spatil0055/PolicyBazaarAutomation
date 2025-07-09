@@ -6,7 +6,7 @@ import io.cucumber.junit.CucumberOptions;
 
 @RunWith(Cucumber.class)
 @CucumberOptions(
-			features = {".//Features/HealthInsurance.feature"},
+			features = {".//Features/PolicyBazaarPartners.feature",".//Features/ContactUsPage.feature"},
 			glue = {"stepDefinitions", "hooks"}
 //			dryRun = false,
 //			monochrome = true,

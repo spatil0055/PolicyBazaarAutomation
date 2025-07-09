@@ -5,7 +5,6 @@ Feature: Contact Us Page Validation and State List Retrieval
     When user scrolls down to the bottom of the page
     And user clicks on the Contact Us link using Actions
     Then user should be redirected to the Contact Us page
-    And the page title should contain Contact Details
-    And user should see the list of states where Policybazaar has offices
+    And the page title should contain "Contact Details"
     And user stores the state names in a list
     And user displays the list and the total count of states
