@@ -7,7 +7,7 @@ import io.cucumber.testng.CucumberOptions;
 
 //@RunWith(Cucumber.class)
 @CucumberOptions(
-			features = {".//Features/CalculatorWorkflow.feature",".//Features/CarInsurance.feature",
+			features = {
 					".//Features/HealthInsurance.feature"},
 			glue = {"stepDefinitions", "hooks"},
 			plugin = {"pretty","io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"}

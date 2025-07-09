@@ -25,7 +25,7 @@ public class HomePage extends BasePage {
 	@FindBy(xpath="//div[@class='ruby-menu-demo-header ']/div/ul/li[2]/a")
 	WebElement healthInsurance;
 	
-	@FindBy(xpath="//div[@class='ruby-col-3 hidden-md'][2]/ul/li")
+	@FindBy(xpath="//div[@class='ruby-row']/div[3]/ul/li")
 	List<WebElement> healthOptions; 
 	
 	public void clickViewAllCalculators() {
