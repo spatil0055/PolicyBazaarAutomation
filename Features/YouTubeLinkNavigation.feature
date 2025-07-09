@@ -6,3 +6,5 @@ Feature: Validate YouTube Link Navigation from Policybazaar Homepage
     And I click on the YouTube icon under "Follow Us"
     Then a new browser tab should open
     And the new tab should contain the Policybazaar YouTube channel
+
+#Completed Shantanu

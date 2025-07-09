@@ -1,5 +1,6 @@
 package stepDefinitions;
 
+import java.io.IOException;
 import java.util.List;
 import java.util.Map;
 
@@ -12,6 +13,7 @@ import pageObjects.FinancialCalculatorPage;
 import pageObjects.HomePage;
 import pageObjects.SavingsCalculatorPage;
 import utilities.ExcelUtil;
+import utilities.ScreenShot;
 
 public class CalculatorWorkflowSteps {
 
@@ -94,10 +96,11 @@ public class CalculatorWorkflowSteps {
 	}
 
 	@Then("user should see the calculated savings result")
-	public void validateTheResult() {
+	public void validateTheResult() throws IOException {
 		String status = savingPageObject.isResultDisplayed();
 		ExcelUtil.writeDataIntoExcel("Calculators", 6, 8, status);
 		System.out.println("Result displayed: " + status);
+		ScreenShot.screenShotTC(BaseClass.getDriver(), "CalculatorResult");
 		// System.out.println(savingPageObject.getResult());
 		// Assert.assertTrue(status);
 	}

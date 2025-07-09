@@ -6,3 +6,5 @@ Feature: Retrieve Term Insurance Menu Items
     Then user should retrieve all menu items listed under Term Insurance
     And user store the menu items in a list
     And user display the list of Term Insurance menu items
+
+#Completed Satvik

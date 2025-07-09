@@ -17,3 +17,6 @@ Feature: Explore and Use Calculators on Policybazaar
     And user click on the Calculate button
     Then user should see the calculated savings result
     And user display the result
+
+
+#Completed Somnath

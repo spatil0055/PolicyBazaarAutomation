@@ -6,3 +6,5 @@ Feature: Retrieve Partner Count from Policybazaar Homepage
     Then user should retrieve all partner elements displayed
     And user store the partner elements in a list
     And user display the total number of partners listed
+
+#Completed MAyank

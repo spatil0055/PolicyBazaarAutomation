@@ -1,5 +1,6 @@
 package stepDefinitions;
 
+import java.io.IOException;
 import java.util.List;
 
 import factory.BaseClass;
@@ -8,6 +9,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObjects.HomePage;
 import utilities.ExcelUtil;
+import utilities.ScreenShot;
 
 public class HealthInsuranceWorkflow {
 	
@@ -22,9 +24,10 @@ public class HealthInsuranceWorkflow {
 	}
 
 	@When("user hover over the Health Insurance menu")
-	public void user_hover_over_the_health_insurance_menu() {
+	public void user_hover_over_the_health_insurance_menu() throws IOException {
 	    //hover to health insurance options
 		homePageObject.hoverHealInsuranceMenu();
+		ScreenShot.screenShotTC(BaseClass.getDriver(), "HealtInsuranceOptions");
 	}
 
 	@Then("user retrieve all menu items under Health Insurance and print count")

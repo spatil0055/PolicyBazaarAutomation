@@ -16,7 +16,7 @@ public class Hooks {
 	@Before
 	public void setup() throws Exception {
 		String browser = Reporter.getCurrentTestResult().getTestContext().getCurrentXmlTest().getParameter("browser");
-		System.out.println("--------------"+browser);
+	
 		driver = BaseClass.initilizeBrowser(browser);
 		properties = BaseClass.getProperties();
 

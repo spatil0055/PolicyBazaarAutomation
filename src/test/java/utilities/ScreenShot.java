@@ -12,36 +12,6 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.io.FileHandler;
 
 
-/*
- * -----------------------------------------------------------------------------
- * File Name   : ScreenShot.java
- * Package     : com.selenium.alertUtilities
- * Created Date: 18th June, 2025
- * Author      : Somnath Patil
- * 
- * Description :
- * This utility class provides functionality to capture screenshots during 
- * Selenium WebDriver test execution. Screenshots are saved with a timestamp 
- * and can be used for debugging or reporting purposes.
- * 
- * Features:
- * - Captures screenshots of the current browser window.
- * - Saves screenshots in the "Screenshots" directory under the project root.
- * - Filenames include the test case name and timestamp for uniqueness.
- * - Returns the full path of the saved screenshot for use in reports.
- * 
- * Dependencies:
- * - Selenium WebDriver
- * - Java IO and Date formatting classes
- * 
- * Usage:
- * - Call `screenShotTC(WebDriver driver, String fileName)` to capture and save 
- *   a screenshot. The method returns the path to the saved image.
- * - Typically used in test failure scenarios to attach screenshots to reports.
- * 
- * -----------------------------------------------------------------------------
- */
-
 
 public class ScreenShot {
 	public static String filepath = System.getProperty("user.dir")+"\\Screenshots\\";

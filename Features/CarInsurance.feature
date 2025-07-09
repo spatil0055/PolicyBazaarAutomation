@@ -8,3 +8,5 @@ Feature: PolicyBazar Car Insurance
     Then User should see an error message for invalid contact details
 		And retrive and print the error message
 		
+#		Completed Somnath
+		

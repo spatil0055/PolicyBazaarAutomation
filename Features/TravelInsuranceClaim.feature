@@ -8,3 +8,5 @@ Feature: Retrieve Travel Insurance Claim Process and Required Documents
     Then user should see the cashless claim process steps
     And user should see the list of documents required for a travel insurance claim
     And user displays both the process and the document list
+
+#in progress Saksham

@@ -9,3 +9,5 @@ Feature: Contact Us Page Validation and State List Retrieval
     And user should see the list of states where Policybazaar has offices
     And user stores the state names in a list
     And user displays the list and the total count of states
+
+#Completed Mayank
