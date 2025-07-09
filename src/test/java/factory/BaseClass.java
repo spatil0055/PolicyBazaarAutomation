@@ -1,8 +1,7 @@
 package factory;
 
-import java.io.FileNotFoundException;
+
 import java.io.FileReader;
-import java.net.MalformedURLException;
 import java.net.URL;
 import java.time.Duration;
 import java.util.Properties;
@@ -24,11 +23,10 @@ public class BaseClass {
 	static Logger logger;
 	static String propertiesPath = System.getProperty("user.dir")+"\\src\\test\\resources\\config.properties";
 	
-	public static WebDriver initilizeBrowser() throws Exception {
-		
+	public static WebDriver initilizeBrowser(String browser) throws Exception {
 		p = getProperties();
 		String executionEnv = p.getProperty("execution_env");
-        String browser = p.getProperty("browser").toLowerCase();
+//        String browser = p.getProperty("browser").toLowerCase();
         String os = p.getProperty("os").toLowerCase();
 		
 		if(executionEnv.equalsIgnoreCase("remote"))

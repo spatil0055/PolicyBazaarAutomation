@@ -4,16 +4,15 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
 
+import utilities.WaitUtils;
+
 public class CarInsurancePage extends BasePage {
 
 	public CarInsurancePage(WebDriver driver) {
 		super(driver);
 	}
 	
-	@FindBy(xpath="//*[@class='main-container']/div[2]/section/div[4]/a")
-	WebElement carInsurance;
-	
-	@FindBy(xpath="//div[@class='headingV3 fontNormal']/span")
+	@FindBy(xpath="//div[contains(@class,'fontNormal')]/span/span")
 	WebElement clickHere;
 	
 	@FindBy(xpath="//div[@class='dropdown']/input")
@@ -39,14 +38,13 @@ public class CarInsurancePage extends BasePage {
 	
 	@FindBy(xpath="//div[@class='errorMsg']")
 	WebElement errMsg;
-	
-	public void navigateToCarInsurance() {
-		carInsurance.click();
-		System.out.println("Navigated to car Insurance");
-	}
+
 	
 	public void continueWithouCarNumber() {
-		clickHere.click();
+		System.out.println("On the Car Insurance page");
+		WaitUtils.waitForClickability(driver,clickHere,10);
+		js.executeScript("arguments[0].scrollIntoView(false)",clickHere);
+		js.executeScript("arguments[0].click()", clickHere);
 		System.out.println("Navigated to new car options without car numeber");
 	}
 	

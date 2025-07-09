@@ -9,7 +9,8 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
 			features = {".//Features/CalculatorWorkflow.feature",".//Features/CarInsurance.feature",
 					".//Features/HealthInsurance.feature"},
-			glue = {"stepDefinitions", "hooks"}
+			glue = {"stepDefinitions", "hooks"},
+			plugin = {"pretty","io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"}
 //			dryRun = false,
 //			monochrome = true,
 //			publish = true

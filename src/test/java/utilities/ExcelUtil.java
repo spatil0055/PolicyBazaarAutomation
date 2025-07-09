@@ -3,7 +3,6 @@ package utilities;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
-import java.util.Properties;
 
 import org.apache.poi.ss.usermodel.CellStyle;
 import org.apache.poi.ss.usermodel.CellType;
@@ -13,34 +12,6 @@ import org.apache.poi.xssf.usermodel.XSSFCell;
 import org.apache.poi.xssf.usermodel.XSSFRow;
 import org.apache.poi.xssf.usermodel.XSSFSheet;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
-
-
-/*
- * -----------------------------------------------------------------------------
- * File Name   : DataDrivenUtils.java
- * Package     : com.selenium.alertUtilities
- * Created Date: 18th June, 2025
- * Author      : Somnath Patil
- * 
- * Description :
- * This utility class provides methods for data-driven testing using Excel and 
- * Properties files. It includes functionalities to:
- * 
- * - Read configuration values (like URL) from a `.properties` file.
- * - Write test execution messages or results into an Excel sheet.
- * - Apply conditional formatting (green/red color) to Excel cells based on test status.
- * 
- * Dependencies:
- * - Apache POI library for Excel file operations.
- * - Java Properties class for reading `.properties` files.
- * 
- * Usage:
- * - Call `getURL(path)` to retrieve the URL from a properties file.
- * - Use `writeDataIntoExcel(row, column, message)` to log test results.
- * - Use `fillGreenColor(row, column)` or `fillRedColor(row, column)` to highlight cells.
- * 
- * -----------------------------------------------------------------------------
- */
 
 
 public class ExcelUtil {

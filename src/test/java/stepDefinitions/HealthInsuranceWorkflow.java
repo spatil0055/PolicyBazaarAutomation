@@ -2,8 +2,6 @@ package stepDefinitions;
 
 import java.util.List;
 
-import org.openqa.selenium.WebElement;
-
 import factory.BaseClass;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
@@ -17,6 +15,7 @@ public class HealthInsuranceWorkflow {
 	
 	@Given("user navigate to the PolicyBazaar homepage")
 	public void user_navigate_to_the_policy_bazaar_homepage() {
+		BaseClass.getLogger().info("Got to Health Insurance menu --> retrive the insurance options");
 	    homePageObject = new HomePage(BaseClass.getDriver());
 	    System.out.println("-----------------------------");	    
 	    System.out.println("Policy Bazar home page opened");
@@ -31,6 +30,7 @@ public class HealthInsuranceWorkflow {
 	@Then("user retrieve all menu items under Health Insurance and print count")
 	public void user_retrieve_all_menu_items_under_health_insurance_and_print_count() {
 	    //get total number of health Insurance
+		BaseClass.getLogger().info("Count the list options --> Display list");
 		int totalOptions = homePageObject.getCountOfHealthInsuranceOptions();
 		ExcelUtil.writeDataIntoExcel("HealthInsurance", 1, 0, String.valueOf(totalOptions));
 	}
