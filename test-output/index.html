@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 1 failed test</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-passed">Suite</span>
+              <span class="suite-name border-failed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -92,7 +92,25 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
+<<<<<<< HEAD
                     <span class="method-stats">1 method,   1 passed</span>
+=======
+                    <span class="method-stats">5 methods, 1 failed,   4 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
+                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Get the car Insurance Error message with Invalid phone number or Email&quot;, &quot;PolicyBazar Car Insurance...)">runScenario("Get the car Insurance Error message with Invalid phone number or Email", "PolicyBazar Car Insurance...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Suite -->
+>>>>>>> 652291fa80d3bb3daa78c56e33a4fffb016e8bbe
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -103,9 +121,30 @@
                     <div class="method-list-content passed suite-Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
+<<<<<<< HEAD
                         <a href="#" panel-name="suite-Suite" title="testRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Get the number of listed partners&quot;, &quot;Retrieve Partner Count from Policybazaar Homepage&quot;)">runScenario("Get the number of listed partners", "Retrieve Partner Count from Policybazaar Homepage")</a> <!-- method navigator-link -->
                       </span>
                       <br/>
+=======
+                        <a href="#" panel-name="suite-Suite" title="testRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify navigation to Contact Us page and retrieve state list&quot;, &quot;Contact Us Page Validation and Stat...)">runScenario("Verify navigation to Contact Us page and retrieve state list", "Contact Us Page Validation and Stat...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Get the number of listed partners&quot;, &quot;Retrieve Partner Count from Policybazaar Homepage&quot;)">runScenario("Get the number of listed partners", "Retrieve Partner Count from Policybazaar Homepage")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Retrieve and use Savings Calculator&quot;, &quot;Explore and Use Calculators on Policybazaar&quot;)">runScenario("Retrieve and use Savings Calculator", "Explore and Use Calculators on Policybazaar")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="testRunner.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Retrieve Health Insurance menu items&quot;, &quot;Get the Health Insurance List&quot;)">runScenario("Retrieve Health Insurance menu items", "Get the Health Insurance List")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+>>>>>>> 652291fa80d3bb3daa78c56e33a4fffb016e8bbe
                     </div> <!-- method-list-content passed suite-Suite -->
                   </li>
                 </ul>
@@ -118,6 +157,59 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
+          <div class="suite-Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">testRunner.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+<<<<<<< HEAD
+=======
+                  <a name="runScenario(&quot;Get the car Insurance Error message with Invalid phone number or Email&quot;, &quot;PolicyBazar Car Insurance...)">
+                  </a> <!-- runScenario("Get the car Insurance Error message with Invalid phone number or Email", "PolicyBazar Car Insurance...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Get the car Insurance Error message with Invalid phone number or Email","PolicyBazar Car Insurance")</span>
+                  <div class="stack-trace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
+  (Session info: chrome=137.0.7151.69)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.33.0&apos;, revision: &apos;2c6aaad03a&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.7&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [7f36e1093bf96ba10ac161d17d273d22, isElementDisplayed {id=f.D398717ED820FCEDD266EB40926DD5EC.d.78A313E0417F73D217D8154161E81F33.e.71}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.69, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\2403760\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51971}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51971/devtoo..., se:cdpVersion: 137.0.7151.69, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (7f36e1093bf96ba10ac161d17d273d22)] -&gt; xpath: //*[@class=&apos;contentBox &apos;]/div/div[3]/div/span[1]]
+Session ID: 7f36e1093bf96ba10ac161d17d273d22
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.isDisplayed(RemoteWebElement.java:282)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy24.isDisplayed(Unknown Source)
+	at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+	at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:656)
+	at org.openqa.selenium.support.ui.ExpectedConditions$23.apply(ExpectedConditions.java:652)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+	at utilities.WaitUtils.waitForClickability(WaitUtils.java:22)
+	at pageObjects.CarInsurancePage.continueWithouCarNumber(CarInsurancePage.java:45)
+	at stepDefinitions.CarInsuranceWorkflow.user_proceed_without_entering_a_car_number(CarInsuranceWorkflow.java:32)
+	at ✽.User proceed without entering a car number(file:///C:/Users/2403760/hackathon-workspace/PolicyBazarAutomation/./Features/CarInsurance.feature:5)
+... Removed 5 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-failed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -126,6 +218,17 @@
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
+                  <a name="runScenario(&quot;Verify navigation to Contact Us page and retrieve state list&quot;, &quot;Contact Us Page Validation and Stat...)">
+                  </a> <!-- runScenario("Verify navigation to Contact Us page and retrieve state list", "Contact Us Page Validation and Stat...) -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify navigation to Contact Us page and retrieve state list","Contact Us Page Validation and State List Retrieval")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+>>>>>>> 652291fa80d3bb3daa78c56e33a4fffb016e8bbe
                   <a name="runScenario(&quot;Get the number of listed partners&quot;, &quot;Retrieve Partner Count from Policybazaar Homepage&quot;)">
                   </a> <!-- runScenario("Get the number of listed partners", "Retrieve Partner Count from Policybazaar Homepage") -->
                   <span class="method-name">runScenario</span>
@@ -134,6 +237,29 @@
 (Runs Cucumber Scenarios)                  </em>
                 </div> <!-- method-content -->
               </div> <!-- method -->
+<<<<<<< HEAD
+=======
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Retrieve and use Savings Calculator&quot;, &quot;Explore and Use Calculators on Policybazaar&quot;)">
+                  </a> <!-- runScenario("Retrieve and use Savings Calculator", "Explore and Use Calculators on Policybazaar") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Retrieve and use Savings Calculator","Explore and Use Calculators on Policybazaar")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Retrieve Health Insurance menu items&quot;, &quot;Get the Health Insurance List&quot;)">
+                  </a> <!-- runScenario("Retrieve Health Insurance menu items", "Get the Health Insurance List") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Retrieve Health Insurance menu items","Get the Health Insurance List")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+>>>>>>> 652291fa80d3bb3daa78c56e33a4fffb016e8bbe
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suite-class-passed -->
         </div> <!-- panel Suite -->
@@ -201,12 +327,36 @@ data.addRows(1);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'runScenario')
 data.setCell(0, 2, 'testRunner.TestRunner')
+<<<<<<< HEAD
 data.setCell(0, 3, 13935);
+=======
+data.setCell(0, 3, 15485);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'testRunner.TestRunner')
+data.setCell(1, 3, 9424);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'testRunner.TestRunner')
+data.setCell(2, 3, 8971);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'testRunner.TestRunner')
+data.setCell(3, 3, 8623);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'testRunner.TestRunner')
+data.setCell(4, 3, 7562);
+>>>>>>> 652291fa80d3bb3daa78c56e33a4fffb016e8bbe
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
+<<<<<<< HEAD
               <span class="suite-total-time">Total running time: 13 seconds</span>
+=======
+              <span class="suite-total-time">Total running time: 50 seconds</span>
+>>>>>>> 652291fa80d3bb3daa78c56e33a4fffb016e8bbe
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -234,6 +384,7 @@ return data;
             <div class="chronological-class">
               <div class="chronological-class-name">testRunner.TestRunner</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
+<<<<<<< HEAD
                 <span class="method-name">setUpClass(org.testng.TestRunner@2fa212df)</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-class before -->
@@ -244,6 +395,36 @@ return data;
               <div class="configuration-class after">
                 <span class="method-name">tearDownClass</span>
                 <span class="method-start">14389 ms</span>
+=======
+                <span class="method-name">setUpClass(org.testng.TestRunner@5a097a83)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Retrieve and use Savings Calculator", "Explore and Use Calculators on Policybazaar")</span>
+                <span class="method-start">472 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Get the car Insurance Error message with Invalid phone number or Email", "PolicyBazar Car Insurance...)</span>
+                <span class="method-start">15963 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify navigation to Contact Us page and retrieve state list", "Contact Us Page Validation and Stat...)</span>
+                <span class="method-start">24590 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Retrieve Health Insurance menu items", "Get the Health Insurance List")</span>
+                <span class="method-start">33563 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Get the number of listed partners", "Retrieve Partner Count from Policybazaar Homepage")</span>
+                <span class="method-start">41127 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">50555 ms</span>
+>>>>>>> 652291fa80d3bb3daa78c56e33a4fffb016e8bbe
               </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
