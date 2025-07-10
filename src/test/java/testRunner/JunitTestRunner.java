@@ -1,11 +1,11 @@
 package testRunner;
 
+import org.junit.runner.RunWith;
 
-
-import io.cucumber.testng.AbstractTestNGCucumberTests;
+import io.cucumber.junit.Cucumber;
 import io.cucumber.testng.CucumberOptions;
 
-//@RunWith(Cucumber.class)
+@RunWith(Cucumber.class)
 @CucumberOptions(
 			//".//Features/CalculatorWorkflow.feature",".//Features/ContactUsPage.feature",".//Features/HealthInsurance.feature"
 		//".//Features/PolicyBazaarPartners.feature",
@@ -17,6 +17,6 @@ import io.cucumber.testng.CucumberOptions;
 //			monochrome = true,
 //			publish = true
 		)
-public class TestRunner extends AbstractTestNGCucumberTests {
+public class JunitTestRunner {
 
 }
