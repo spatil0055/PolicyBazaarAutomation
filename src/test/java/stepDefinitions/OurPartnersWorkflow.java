@@ -6,6 +6,7 @@ import factory.BaseClass;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObjects.HomePage;
+import utilities.ExcelUtil;
 
 
 public class OurPartnersWorkflow {
@@ -21,13 +22,23 @@ public class OurPartnersWorkflow {
 	@Then("user should retrieve all partner elements displayed")
 	public void user_should_retrieve_all_partner_elements_displayed() {
 	    List <String> PartnersList=homePageObject.listOfPartners();
+	    int r=1;
+	    String na="Name not Available";
+	    for (String ele:PartnersList) {
+	    if (!ele.isEmpty())
+	    ExcelUtil.writeDataIntoExcel("Partners", r, 1,ele);
+	    else
+	    ExcelUtil.writeDataIntoExcel("Partners", r, 1, na); 
+	    r++;
+	    }
 	    System.out.println("The List of Partners is stored in a list");
 	}
 
 	@Then("user display the total number of partners listed")
 	public void user_display_the_total_number_of_partners_listed() {
 		int totalPartners = homePageObject.displayListOfPartners();
-	    
+		ExcelUtil.writeDataIntoExcel("Partners", 1, 0, String.valueOf(totalPartners));
+		
 	}
 
 
