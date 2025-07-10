@@ -7,18 +7,16 @@ import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObjects.CarInsurancePage;
-import pageObjects.HomePage;
 import utilities.ExcelUtil;
-import utilities.JsonReader;
+import utilities.XmlReader;
 import utilities.ScreenShot;
 
 public class CarInsuranceWorkflow  {
 	
 	
 	CarInsurancePage carInsuranceObject;
-	String[] carData = JsonReader.getCarData();
-//	HomePage homePageObject = new HomePage(BaseClass.getDriver());
-	
+	String[] carData = XmlReader.getCarData();
+
 	@Given("User navigate to the PolicyBazaar car insurance page")
 	public void user_navigate_to_the_policy_bazaar_car_insurance_page() {
 		BaseClass.getLogger().info("Got to products section --> click on Car Insurance");

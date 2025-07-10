@@ -6,11 +6,9 @@ import java.util.Map;
 
 import factory.BaseClass;
 import io.cucumber.datatable.DataTable;
-import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObjects.FinancialCalculatorPage;
-import pageObjects.HomePage;
 import pageObjects.SavingsCalculatorPage;
 import utilities.ExcelUtil;
 import utilities.ScreenShot;
@@ -19,7 +17,6 @@ public class CalculatorWorkflowSteps {
 
 	FinancialCalculatorPage calculatorPageObject;
 	SavingsCalculatorPage savingPageObject;
-//	HomePage homePageObject = new HomePage(BaseClass.getDriver());
 	
 	@When("user click on the View All Calculators link")
 	public void clickOnViewAllCalculators() {

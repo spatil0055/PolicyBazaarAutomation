@@ -3,18 +3,12 @@ package stepDefinitions;
 import java.io.IOException;
 import java.util.List;
 
-import org.openqa.selenium.WebElement;
-
 import factory.BaseClass;
-import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
-import pageObjects.BasePage;
 import pageObjects.ContactPage;
-import pageObjects.HomePage;
 
 import utilities.ScreenShot;
-
 import utilities.ExcelUtil;
 
 
@@ -22,7 +16,6 @@ public class ContactPageWorkflow {
 
     
     ContactPage contactPageObject;
-//    HomePage homePageObject = new HomePage(BaseClass.getDriver());
 
     @When("user scrolls down to the bottom of the page")
     public void user_scrolls_down_to_the_bottom_of_the_page() {

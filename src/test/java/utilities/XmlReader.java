@@ -7,7 +7,7 @@ import javax.xml.parsers.DocumentBuilderFactory;
 
 import org.w3c.dom.Document;
 
-public class JsonReader  {
+public class XmlReader  {
 	static String filePath = System.getProperty("user.dir") + "//src//test//resources//CarData.xml";
 	
 	public static String[] getCarData(){
