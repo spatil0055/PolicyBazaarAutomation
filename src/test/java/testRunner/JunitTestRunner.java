@@ -12,7 +12,12 @@ import io.cucumber.testng.CucumberOptions;
 			features = {".//Features/TC_02_CalculatorWorkflow.feature",".//Features/TC_04_ContactUsPage.feature",".//Features/TC_05_HealthInsurance.feature",
 					".//Features/TC_06_PolicyBazaarPartners.feature",".//Features/TC_03_CarInsurance.feature"},
 			glue = {"stepDefinitions", "hooks"},
-			plugin = {"pretty","io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"}
+			plugin = {"pretty",
+					"html:test-output/cucumber-reports.html",
+			        "json:test-output/cucumber.json",
+			        "com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:",
+			        "io.qameta.allure.cucumber7jvm.AllureCucumber7Jvm"},
+			monochrome = true
 //			dryRun = false,
 //			monochrome = true,
 //			publish = true
