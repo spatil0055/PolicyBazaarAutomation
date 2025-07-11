@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="9" passed="8" failed="1" skipped="0">
+<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-07-11T18:00:58 IST" name="Suite" finished-at="2025-07-11T18:02:44 IST" duration-ms="105599">
+  <suite started-at="2025-07-11T18:20:27 IST" name="Suite" finished-at="2025-07-11T18:21:08 IST" duration-ms="41530">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@6f0cb5a1]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-07-11T18:00:58 IST" name="ChromeTest" finished-at="2025-07-11T18:02:44 IST" duration-ms="105599">
+    <test started-at="2025-07-11T18:20:27 IST" name="ChromeTest" finished-at="2025-07-11T18:21:08 IST" duration-ms="41530">
       <class name="testRunner.TestNGTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:00:58 IST" name="setUpClass" finished-at="2025-07-11T18:01:00 IST" duration-ms="2168" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestNGTestRunner@6f0cb5a1]" started-at="2025-07-11T18:20:27 IST" name="setUpClass" finished-at="2025-07-11T18:20:29 IST" duration-ms="2049" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@7c7caff1]]>
+                <![CDATA[org.testng.TestRunner@62a5e4c7]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:01:01 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:01:19 IST" duration-ms="18474" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@6f0cb5a1]" started-at="2025-07-11T18:20:29 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:20:45 IST" duration-ms="15863" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -37,7 +37,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:01:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:01:34 IST" duration-ms="15452" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@6f0cb5a1]" started-at="2025-07-11T18:20:45 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:21:00 IST" duration-ms="14768" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -53,7 +53,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:01:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:01:43 IST" duration-ms="8680" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@6f0cb5a1]" started-at="2025-07-11T18:21:00 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:21:08 IST" duration-ms="8663" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -74,10 +74,10 @@ For documentation on this error, please visit: https://www.selenium.dev/document
 Build info: version: '4.33.0', revision: '2c6aaad03a'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [9bb185b205451bcf6d614ac3fb3d5439, isElementDisplayed {id=f.8EA7A26675B85350C95C67566C3CAD06.d.5FD327AEA5EECEDA47457AAD7C1EF57C.e.72}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.69, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\2403723\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59445}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59445/devtoo..., se:cdpVersion: 137.0.7151.69, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (9bb185b205451bcf6d614ac3fb3d5439)] -> xpath: //*[@class='contentBox ']/div/div[3]/div/span[1]]
-Session ID: 9bb185b205451bcf6d614ac3fb3d5439]]>
+Command: [f1fecd796b76b905a9843dc44576e326, isElementDisplayed {id=f.28F31000F22ABBDDF3EE6C1F17C2CFF0.d.DAFEBAFA8B11D416EBC3FE22587DBDCB.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.69, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\2403723\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62332}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62332/devtoo..., se:cdpVersion: 137.0.7151.69, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f1fecd796b76b905a9843dc44576e326)] -> xpath: //*[@class='contentBox ']/div/div[3]/div/span[1]]
+Session ID: f1fecd796b76b905a9843dc44576e326]]>
             </message>
             <full-stacktrace>
               <![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found in the current frame
@@ -86,10 +86,10 @@ For documentation on this error, please visit: https://www.selenium.dev/document
 Build info: version: '4.33.0', revision: '2c6aaad03a'
 System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.5'
 Driver info: org.openqa.selenium.chrome.ChromeDriver
-Command: [9bb185b205451bcf6d614ac3fb3d5439, isElementDisplayed {id=f.8EA7A26675B85350C95C67566C3CAD06.d.5FD327AEA5EECEDA47457AAD7C1EF57C.e.72}]
-Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.69, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\2403723\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59445}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59445/devtoo..., se:cdpVersion: 137.0.7151.69, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
-Element: [[ChromeDriver: chrome on windows (9bb185b205451bcf6d614ac3fb3d5439)] -> xpath: //*[@class='contentBox ']/div/div[3]/div/span[1]]
-Session ID: 9bb185b205451bcf6d614ac3fb3d5439
+Command: [f1fecd796b76b905a9843dc44576e326, isElementDisplayed {id=f.28F31000F22ABBDDF3EE6C1F17C2CFF0.d.DAFEBAFA8B11D416EBC3FE22587DBDCB.e.73}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.69, chrome: {chromedriverVersion: 137.0.7151.119 (e0ac9d12dff..., userDataDir: C:\Users\2403723\AppData\Lo...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:62332}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:62332/devtoo..., se:cdpVersion: 137.0.7151.69, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f1fecd796b76b905a9843dc44576e326)] -> xpath: //*[@class='contentBox ']/div/div[3]/div/span[1]]
+Session ID: f1fecd796b76b905a9843dc44576e326
 at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
 at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
 at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
@@ -122,103 +122,7 @@ at ✽.User proceed without entering a car number(file:///C:/Users/2403723/Hacka
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:01:43 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:01:54 IST" duration-ms="11020" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify navigation to Contact Us page and retrieve state list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Contact Us Page Validation and State List Retrieval"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:01:54 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:02:03 IST" duration-ms="9321" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Retrieve Health Insurance menu items"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Get the Health Insurance List"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:02:03 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:02:16 IST" duration-ms="12144" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Get the number of listed partners"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Retrieve Partner Count from Policybazaar Homepage"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:02:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:02:25 IST" duration-ms="9210" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Attempt to sign in with invalid data"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Sign In with Invalid Credentials"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:02:25 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:02:34 IST" duration-ms="8851" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Get all Term Insurance menu items from Policybazaar"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Retrieve Term Insurance Menu Items"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:02:34 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T18:02:44 IST" duration-ms="10107" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Get cashless claim process and documents for Travel Insurance"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Retrieve Travel Insurance Claim Process and Required Documents"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestNGTestRunner@47547132]" started-at="2025-07-11T18:02:44 IST" name="tearDownClass" finished-at="2025-07-11T18:02:44 IST" duration-ms="40" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestNGTestRunner@6f0cb5a1]" started-at="2025-07-11T18:21:08 IST" name="tearDownClass" finished-at="2025-07-11T18:21:08 IST" duration-ms="59" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
