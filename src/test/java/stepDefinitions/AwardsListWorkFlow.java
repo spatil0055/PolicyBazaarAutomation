@@ -1,5 +1,6 @@
 package stepDefinitions;
 
+import java.io.IOException;
 import java.util.List;
 
 import factory.BaseClass;
@@ -7,6 +8,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObjects.AwardPage;
 import utilities.ExcelUtil;
+import utilities.ScreenShot;
 
 public class AwardsListWorkFlow {
 	
@@ -28,22 +30,28 @@ public class AwardsListWorkFlow {
 	}
 
 	@Then("user retrieve all award entries listed for the year 2024 and display count")
-	public void user_retrieve_all_award_entries_listed_for_the_year() {
+	public void user_retrieve_all_award_entries_listed_for_the_year(){
 	    // Write code here that turns the phrase above into concrete actions
 	    awardPageObject.hoverToAwardListSection();
 	    int awardCount=awardPageObject.getCountOfAwards();
+	    
+	    
 	    ExcelUtil.writeDataIntoExcel("Awards", 1, 1, String.valueOf(awardCount));
 	}
 
 	@Then("user display the list of awards")
-	public void user_display_the_list_of_awards_and_the_total_count() {
+	public void user_display_the_list_of_awards_and_the_total_count() throws IOException {
 	    // Write code here that turns the phrase above into concrete actions
+		BaseClass.getLogger().info("Retrieved Award List");
 	    List<String> awardList=awardPageObject.getAwardList();
+	    
+	    ScreenShot.screenShotTC(BaseClass.getDriver(), "AwarsList");
+	    
 	    int r=1;
 	    for(String award:awardList) {
 	    	ExcelUtil.writeDataIntoExcel("Awards", r++, 2, award);
 	    }
-	    BaseClass.getLogger().info("Retrieved Award List");
+	   
 	}
 	
 

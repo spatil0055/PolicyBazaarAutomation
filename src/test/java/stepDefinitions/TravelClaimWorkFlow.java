@@ -1,5 +1,6 @@
 package stepDefinitions;
 
+import java.io.IOException;
 import java.util.List;
 
 import factory.BaseClass;
@@ -7,6 +8,7 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import pageObjects.TravelClaimInfo;
 import utilities.ExcelUtil;
+import utilities.ScreenShot;
 
 public class TravelClaimWorkFlow {
 	
@@ -30,8 +32,11 @@ public class TravelClaimWorkFlow {
 	}
 
 	@Then("user should see the cashless claim process steps and display process list")
-	public void user_should_see_the_cashless_claim_process_steps() {
+	public void user_should_see_the_cashless_claim_process_steps() throws IOException {
 	    List<String> processList=travelClaimObject.getProcessList();
+	    
+	    ScreenShot.screenShotTC(BaseClass.getDriver(), "ClaimProcessList");
+	    
 		int r=1;
 	    for(String process:processList) {
 	    	ExcelUtil.writeDataIntoExcel("TravelClaim", r++, 0, process);
@@ -40,9 +45,10 @@ public class TravelClaimWorkFlow {
 	}
 
 	@Then("user should see the list of documents required for a travel insurance claim and display it")
-	public void user_should_see_the_list_of_documents_required_for_a_travel_insurance_claim() {
+	public void user_should_see_the_list_of_documents_required_for_a_travel_insurance_claim() throws IOException {
 		List<String> docList=travelClaimObject.getDocChecklist();
 		int r=1;
+		ScreenShot.screenShotTC(BaseClass.getDriver(),"DocumentRequired");
 	    for(String doc:docList) {
 	    	ExcelUtil.writeDataIntoExcel("TravelClaim", r++, 1, doc);
 	    }

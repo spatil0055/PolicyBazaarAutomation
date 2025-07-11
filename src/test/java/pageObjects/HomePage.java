@@ -47,6 +47,15 @@ public class HomePage extends BasePage {
 	
 	@FindBy(xpath="//div[@class='ruby-menu-demo-header ']/div/ul/li[4]/ul/li[3]")
 	WebElement claimSection;
+	
+	@FindBy(xpath = "//div[@class='ruby-menu-demo-header ']/div/ul/li[2]/a")
+	WebElement termInsurance;
+	
+	@FindBy(xpath="//div[@class='ruby-col-3']/ul[1]/li")
+	List<WebElement> termOptions;
+	
+	@FindBy(xpath="//div[@class='policywarp']/div[2]/div/ul/li[8]/a")
+	WebElement signInBtn;
 
 	public void clickViewAllCalculators() {
 		js.executeScript("arguments[0].scrollIntoView(true);", viewAllCalculators);
@@ -133,6 +142,31 @@ public class HomePage extends BasePage {
 		
 		public void clickClaimSection() {
 			claimSection.click();
+		}
+		
+		public void hoverTermInsuranceMenu() {
+			action.moveToElement(termInsurance).perform();
+			System.out.println("Hover on the Term Insurance Menu");
+		}
+
+		public int getCountOfTermInsuranceOptions() {
+			int termCount = termOptions.size();
+			System.out.println("Total available Term Insurance Options are: " + termCount);
+			return termCount;
+		}
+
+		public List<String> getTermInsuranceOptionsList() {
+			List<String> opt = new ArrayList<>();
+			System.out.println("List of available Term Insurance options are ");
+			for (WebElement ele : termOptions) {
+				System.out.println(ele.getText());
+				opt.add(ele.getText());
+			}
+			return opt;
+		}
+		
+		public void clickSignIn() {
+			signInBtn.click();
 		}
 	//SAKSHAM
 }

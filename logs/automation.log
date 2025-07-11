@@ -1,305 +1,74 @@
-12:00:50.069 [main] DEBUG - Save part 'xl/workbook.xml'
-12:00:50.083 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:00:50.083 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:00:50.084 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:00:50.084 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:00:50.084 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:00:50.085 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:00:50.085 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:00:50.102 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:00:50.102 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:00:50.129 [main] DEBUG - Save content types part
-12:00:50.131 [main] DEBUG - Save package relationships
-12:00:50.132 [main] DEBUG - Save part 'docProps/app.xml'
-12:00:50.132 [main] DEBUG - Save part 'docProps/core.xml'
-12:00:50.133 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:00:50.133 [main] DEBUG - Save part 'xl/styles.xml'
-12:00:50.133 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:00:50.134 [main] DEBUG - Save part 'xl/workbook.xml'
-12:00:50.135 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:00:50.135 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:00:50.135 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:00:50.135 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:00:50.136 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:00:50.136 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:00:50.136 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:00:50.158 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:00:50.159 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:00:50.185 [main] DEBUG - Save content types part
-12:00:50.186 [main] DEBUG - Save package relationships
-12:00:50.187 [main] DEBUG - Save part 'docProps/app.xml'
-12:00:50.187 [main] DEBUG - Save part 'docProps/core.xml'
-12:00:50.189 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:00:50.189 [main] DEBUG - Save part 'xl/styles.xml'
-12:00:50.189 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:00:50.190 [main] DEBUG - Save part 'xl/workbook.xml'
-12:00:50.192 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:00:50.192 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:00:50.192 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:00:50.192 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:00:50.193 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:00:50.193 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:00:50.193 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:00:50.222 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:00:50.223 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:00:50.245 [main] DEBUG - Save content types part
-12:00:50.247 [main] DEBUG - Save package relationships
-12:00:50.247 [main] DEBUG - Save part 'docProps/app.xml'
-12:00:50.248 [main] DEBUG - Save part 'docProps/core.xml'
-12:00:50.249 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:00:50.249 [main] DEBUG - Save part 'xl/styles.xml'
-12:00:50.249 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:00:50.250 [main] DEBUG - Save part 'xl/workbook.xml'
-12:00:50.251 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:00:50.251 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:00:50.251 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:00:50.251 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:00:50.251 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:00:50.252 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:00:50.252 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:00:50.273 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:00:50.273 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:00:50.302 [main] DEBUG - Save content types part
-12:00:50.303 [main] DEBUG - Save package relationships
-12:00:50.304 [main] DEBUG - Save part 'docProps/app.xml'
-12:00:50.304 [main] DEBUG - Save part 'docProps/core.xml'
-12:00:50.305 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:00:50.305 [main] DEBUG - Save part 'xl/styles.xml'
-12:00:50.306 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:00:50.306 [main] DEBUG - Save part 'xl/workbook.xml'
-12:00:50.307 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:00:50.307 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:00:50.307 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:00:50.307 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:00:50.308 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:00:50.308 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:00:50.308 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:00:50.309 [main] INFO  - Retrieved Document Checklist
-12:02:23.905 [main] INFO  - Go to Travel Claim Section --> Retreive Process List and Document Checklist
-12:02:25.920 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:25.924 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:26.188 [main] TRACE - Loading type system org.apache.poi.schemas.ooxml.system.ooxml
-12:02:26.193 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
-12:02:26.194 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
-12:02:26.195 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
-12:02:26.195 [main] TRACE - Loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
-12:02:26.196 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
-12:02:26.209 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLTOOLS
-12:02:26.211 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
-12:02:26.215 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLSCHEMA
-12:02:26.216 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLLANG
-12:02:26.216 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLLANG
-12:02:26.217 [main] TRACE - Reading unresolved handles for type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
-12:02:26.217 [main] TRACE - Finished loading type system org.apache.xmlbeans.metadata.system.sXMLCONFIG
-12:02:26.217 [main] TRACE - Reading unresolved handles for type system org.apache.poi.schemas.ooxml.system.ooxml
-12:02:26.250 [main] TRACE - Finished loading type system org.apache.poi.schemas.ooxml.system.ooxml
-12:02:26.251 [main] TRACE - Resolving type for handle sstf81fdoctype
-12:02:26.321 [main] TRACE - Resolving type for handle ctsst44f3type
-12:02:26.331 [main] TRACE - Resolving type for handle ctrsta472type
-12:02:26.361 [main] TRACE - Resolving type for handle themefd26doctype
-12:02:26.372 [main] TRACE - Resolving type for handle stylesheet5d8bdoctype
-12:02:26.376 [main] TRACE - Resolving type for handle ctstylesheet4257type
-12:02:26.380 [main] TRACE - Resolving type for handle ctfonts6623type
-12:02:26.382 [main] TRACE - Resolving type for handle ctfont14d8type
-12:02:26.391 [main] TRACE - Resolving type for handle ctfills2c6ftype
-12:02:26.395 [main] TRACE - Resolving type for handle ctfill550ctype
-12:02:26.399 [main] TRACE - Resolving type for handle ctborders0d66type
-12:02:26.402 [main] TRACE - Resolving type for handle ctborderf935type
-12:02:26.405 [main] TRACE - Resolving type for handle ctcellxfs1322type
-12:02:26.408 [main] TRACE - Resolving type for handle ctxf97f7type
-12:02:26.413 [main] TRACE - Resolving type for handle ctcellstylexfsa81ftype
-12:02:26.418 [main] TRACE - Resolving type for handle ctdxfsb26atype
-12:02:26.423 [main] TRACE - Resolving type for handle cttablestyles872ftype
-12:02:26.426 [main] TRACE - Resolving type for handle workbookec17doctype
-12:02:26.431 [main] TRACE - Resolving type for handle ctworkbook83c3type
-12:02:26.448 [main] TRACE - Resolving type for handle ctsheets49fdtype
-12:02:26.451 [main] TRACE - Resolving type for handle ctsheet4dbetype
-12:02:26.454 [main] TRACE - Resolving type for handle strelationshipid1e94type
-12:02:26.457 [main] TRACE - Resolving type for handle worksheetf539doctype
-12:02:26.463 [main] TRACE - Resolving type for handle ctworksheet530dtype
-12:02:26.473 [main] TRACE - Resolving type for handle ctcols627ctype
-12:02:26.476 [main] TRACE - Resolving type for handle ctcola95ftype
-12:02:26.489 [main] TRACE - Resolving type for handle ctsheetdata8408type
-12:02:26.492 [main] TRACE - Resolving type for handle ctrowdd39type
-12:02:26.497 [main] TRACE - Resolving type for handle ctcell842btype
-12:02:26.509 [main] TRACE - Resolving type for handle stcellrefe4e0type
-12:02:26.540 [main] TRACE - Resolving type for handle stxstringf179type
-12:02:26.546 [main] TRACE - Resolving type for handle stcelltypebf95type
-12:02:26.556 [main] TRACE - Resolving type for handle stcellstylexfid70c7type
-12:02:26.563 [main] TRACE - Resolving type for handle ctsheetdimensiond310type
-12:02:26.564 [main] TRACE - Resolving type for handle stref90a2type
-12:02:26.580 [main] TRACE - Resolving type for handle ctnumfmtsb58btype
-12:02:26.587 [main] TRACE - Resolving type for handle propertiesee84doctype
-12:02:26.590 [main] TRACE - Resolving type for handle ctproperties3f10type
-12:02:26.595 [main] TRACE - Resolving type for handle properties288cdoctype
-12:02:26.596 [main] TRACE - Resolving type for handle ctproperties2c18type
-12:02:26.607 [main] DEBUG - Save content types part
-12:02:26.665 [main] DEBUG - Save package relationships
-12:02:26.672 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:26.673 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:26.676 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:26.676 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:26.677 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:26.677 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:26.678 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:26.679 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:26.679 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:26.679 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:26.679 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:26.679 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:26.679 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:26.713 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:26.714 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:26.767 [main] DEBUG - Save content types part
-12:02:26.768 [main] DEBUG - Save package relationships
-12:02:26.769 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:26.769 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:26.771 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:26.771 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:26.771 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:26.772 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:26.773 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:26.774 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:26.774 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:26.774 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:26.774 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:26.775 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:26.775 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:26.805 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:26.806 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:26.846 [main] DEBUG - Save content types part
-12:02:26.847 [main] DEBUG - Save package relationships
-12:02:26.848 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:26.848 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:26.849 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:26.850 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:26.850 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:26.850 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:26.851 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:26.852 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:26.852 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:26.853 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:26.853 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:26.853 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:26.854 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:26.881 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:26.882 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:26.910 [main] DEBUG - Save content types part
-12:02:26.912 [main] DEBUG - Save package relationships
-12:02:26.912 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:26.913 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:26.914 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:26.914 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:26.914 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:26.914 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:26.916 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:26.917 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:26.917 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:26.918 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:26.918 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:26.918 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:26.919 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:26.919 [main] INFO  - Retrieved Process List
-12:02:27.067 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:27.067 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:27.100 [main] DEBUG - Save content types part
-12:02:27.103 [main] DEBUG - Save package relationships
-12:02:27.104 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:27.105 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:27.107 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:27.107 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:27.108 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:27.108 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:27.110 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:27.110 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:27.110 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:27.111 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:27.111 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:27.111 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:27.111 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:27.138 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:27.139 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:27.163 [main] DEBUG - Save content types part
-12:02:27.165 [main] DEBUG - Save package relationships
-12:02:27.166 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:27.166 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:27.167 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:27.168 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:27.168 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:27.168 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:27.169 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:27.169 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:27.169 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:27.170 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:27.170 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:27.170 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:27.170 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:27.193 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:27.193 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:27.218 [main] DEBUG - Save content types part
-12:02:27.219 [main] DEBUG - Save package relationships
-12:02:27.219 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:27.220 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:27.220 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:27.221 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:27.221 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:27.221 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:27.222 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:27.222 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:27.223 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:27.223 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:27.223 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:27.223 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:27.223 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:27.248 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:27.249 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:27.272 [main] DEBUG - Save content types part
-12:02:27.274 [main] DEBUG - Save package relationships
-12:02:27.275 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:27.275 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:27.276 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:27.276 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:27.277 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:27.277 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:27.278 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:27.278 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:27.278 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:27.279 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:27.279 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:27.279 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:27.279 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:27.302 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:27.304 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:27.335 [main] DEBUG - Save content types part
-12:02:27.338 [main] DEBUG - Save package relationships
-12:02:27.340 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:27.340 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:27.342 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:27.343 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:27.343 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:27.344 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:27.346 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:27.346 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:27.347 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:27.347 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:27.348 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:27.348 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:27.348 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:27.378 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
-12:02:27.380 [main] DEBUG - Parsing relationship: /_rels/.rels
-12:02:27.406 [main] DEBUG - Save content types part
-12:02:27.407 [main] DEBUG - Save package relationships
-12:02:27.408 [main] DEBUG - Save part 'docProps/app.xml'
-12:02:27.408 [main] DEBUG - Save part 'docProps/core.xml'
-12:02:27.409 [main] DEBUG - Save part 'xl/sharedStrings.xml'
-12:02:27.409 [main] DEBUG - Save part 'xl/styles.xml'
-12:02:27.410 [main] DEBUG - Save part 'xl/theme/theme1.xml'
-12:02:27.410 [main] DEBUG - Save part 'xl/workbook.xml'
-12:02:27.411 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
-12:02:27.411 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
-12:02:27.411 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
-12:02:27.411 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
-12:02:27.412 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
-12:02:27.412 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
-12:02:27.412 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
-12:02:27.413 [main] INFO  - Retrieved Document Checklist
+18:02:41.632 [main] DEBUG - Save package relationships
+18:02:41.638 [main] DEBUG - Save part 'docProps/app.xml'
+18:02:41.638 [main] DEBUG - Save part 'docProps/core.xml'
+18:02:41.639 [main] DEBUG - Save part 'xl/sharedStrings.xml'
+18:02:41.639 [main] DEBUG - Save part 'xl/styles.xml'
+18:02:41.639 [main] DEBUG - Save part 'xl/theme/theme1.xml'
+18:02:41.639 [main] DEBUG - Save part 'xl/workbook.xml'
+18:02:41.640 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
+18:02:41.640 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
+18:02:41.641 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
+18:02:41.649 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
+18:02:41.649 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
+18:02:41.649 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
+18:02:41.649 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
+18:02:41.650 [main] DEBUG - Save part 'xl/worksheets/sheet8.xml'
+18:02:41.650 [main] DEBUG - Save part 'xl/worksheets/sheet9.xml'
+18:02:41.670 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:02:41.670 [main] DEBUG - Parsing relationship: /_rels/.rels
+18:02:41.684 [main] DEBUG - Save content types part
+18:02:41.684 [main] DEBUG - Save package relationships
+18:02:41.685 [main] DEBUG - Save part 'docProps/app.xml'
+18:02:41.685 [main] DEBUG - Save part 'docProps/core.xml'
+18:02:41.685 [main] DEBUG - Save part 'xl/sharedStrings.xml'
+18:02:41.686 [main] DEBUG - Save part 'xl/styles.xml'
+18:02:41.686 [main] DEBUG - Save part 'xl/theme/theme1.xml'
+18:02:41.686 [main] DEBUG - Save part 'xl/workbook.xml'
+18:02:41.687 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
+18:02:41.687 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
+18:02:41.687 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
+18:02:41.687 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
+18:02:41.687 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
+18:02:41.687 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
+18:02:41.687 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
+18:02:41.688 [main] DEBUG - Save part 'xl/worksheets/sheet8.xml'
+18:02:41.688 [main] DEBUG - Save part 'xl/worksheets/sheet9.xml'
+18:02:41.714 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:02:41.715 [main] DEBUG - Parsing relationship: /_rels/.rels
+18:02:41.729 [main] DEBUG - Save content types part
+18:02:41.730 [main] DEBUG - Save package relationships
+18:02:41.730 [main] DEBUG - Save part 'docProps/app.xml'
+18:02:41.730 [main] DEBUG - Save part 'docProps/core.xml'
+18:02:41.731 [main] DEBUG - Save part 'xl/sharedStrings.xml'
+18:02:41.731 [main] DEBUG - Save part 'xl/styles.xml'
+18:02:41.731 [main] DEBUG - Save part 'xl/theme/theme1.xml'
+18:02:41.731 [main] DEBUG - Save part 'xl/workbook.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet8.xml'
+18:02:41.732 [main] DEBUG - Save part 'xl/worksheets/sheet9.xml'
+18:02:41.759 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:02:41.759 [main] DEBUG - Parsing relationship: /_rels/.rels
+18:02:41.770 [main] DEBUG - Save content types part
+18:02:41.770 [main] DEBUG - Save package relationships
+18:02:41.771 [main] DEBUG - Save part 'docProps/app.xml'
+18:02:41.771 [main] DEBUG - Save part 'docProps/core.xml'
+18:02:41.771 [main] DEBUG - Save part 'xl/sharedStrings.xml'
+18:02:41.771 [main] DEBUG - Save part 'xl/styles.xml'
+18:02:41.772 [main] DEBUG - Save part 'xl/theme/theme1.xml'
+18:02:41.772 [main] DEBUG - Save part 'xl/workbook.xml'
+18:02:41.772 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
+18:02:41.772 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
+18:02:41.772 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
+18:02:41.773 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
+18:02:41.773 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
+18:02:41.773 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
+18:02:41.773 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
+18:02:41.773 [main] DEBUG - Save part 'xl/worksheets/sheet8.xml'
+18:02:41.773 [main] DEBUG - Save part 'xl/worksheets/sheet9.xml'
+18:02:41.773 [main] INFO  - Retrieved Document Checklist
