@@ -5,8 +5,7 @@ Feature: Retrieve Travel Insurance Claim Process and Required Documents
     When user hovers over the Claims menu
     And user clicks on Know More About Filing Claim
     And user selects Travel Insurance from the product list
-    Then user should see the cashless claim process steps
-    And user should see the list of documents required for a travel insurance claim
-    And user displays both the process and the document list
+    Then user should see the cashless claim process steps and display process list
+    And user should see the list of documents required for a travel insurance claim and display it
 
 #in progress Saksham

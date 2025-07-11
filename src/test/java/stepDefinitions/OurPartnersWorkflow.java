@@ -17,7 +17,7 @@ public class OurPartnersWorkflow {
 
 	@When("user scroll to the Our Partners section")
 	public void user_scroll_to_the_section() {
-
+		BaseClass.getLogger().info("Go to Home Page --> Move to Partners Section");
 		BaseStep.homePageObject.navigateToOurPartners();
 
 	}
@@ -25,6 +25,7 @@ public class OurPartnersWorkflow {
 	@Then("user should retrieve all partner elements displayed")
 
 	public void user_should_retrieve_all_partner_elements_displayed() throws IOException {
+		BaseClass.getLogger().info("Display the list of partners");
 		List<String> PartnersList = BaseStep.homePageObject.listOfPartners();
 		int r = 1;
 		String na = "Name not Available";
@@ -41,6 +42,7 @@ public class OurPartnersWorkflow {
 
 	@Then("user display the total number of partners listed")
 	public void user_display_the_total_number_of_partners_listed() {
+		
 		int totalPartners = BaseStep.homePageObject.displayListOfPartners();
 
 		ExcelUtil.writeDataIntoExcel("Partners", 1, 0, String.valueOf(totalPartners));

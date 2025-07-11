@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 11:04:54.366 [main] DEBUG - Save part 'docProps/app.xml'
 11:04:54.371 [main] DEBUG - Save part 'docProps/core.xml'
 11:04:54.373 [main] DEBUG - Save part 'xl/sharedStrings.xml'
@@ -549,3 +550,46 @@
 11:04:57.456 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
 11:04:57.457 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
 11:04:57.457 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
+=======
+18:20:56.143 [main] INFO  - Fill all the required results --> click on calculate.
+18:20:56.820 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:20:56.821 [main] DEBUG - Parsing relationship: /_rels/.rels
+18:20:56.844 [main] DEBUG - Save content types part
+18:20:56.846 [main] DEBUG - Save package relationships
+18:20:56.846 [main] DEBUG - Save part 'docProps/app.xml'
+18:20:56.846 [main] DEBUG - Save part 'docProps/core.xml'
+18:20:56.847 [main] DEBUG - Save part 'xl/sharedStrings.xml'
+18:20:56.848 [main] DEBUG - Save part 'xl/styles.xml'
+18:20:56.848 [main] DEBUG - Save part 'xl/theme/theme1.xml'
+18:20:56.849 [main] DEBUG - Save part 'xl/workbook.xml'
+18:20:56.851 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
+18:20:56.852 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
+18:20:56.852 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
+18:20:56.853 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
+18:20:56.853 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
+18:20:56.853 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
+18:20:56.854 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
+18:20:56.854 [main] DEBUG - Save part 'xl/worksheets/sheet8.xml'
+18:20:56.855 [main] DEBUG - Save part 'xl/worksheets/sheet9.xml'
+18:20:57.092 [main] INFO  - Display the calculated results.
+18:20:57.236 [main] DEBUG - Parsing relationship: /xl/_rels/workbook.xml.rels
+18:20:57.238 [main] DEBUG - Parsing relationship: /_rels/.rels
+18:20:57.269 [main] DEBUG - Save content types part
+18:20:57.270 [main] DEBUG - Save package relationships
+18:20:57.271 [main] DEBUG - Save part 'docProps/app.xml'
+18:20:57.271 [main] DEBUG - Save part 'docProps/core.xml'
+18:20:57.272 [main] DEBUG - Save part 'xl/sharedStrings.xml'
+18:20:57.273 [main] DEBUG - Save part 'xl/styles.xml'
+18:20:57.274 [main] DEBUG - Save part 'xl/theme/theme1.xml'
+18:20:57.275 [main] DEBUG - Save part 'xl/workbook.xml'
+18:20:57.280 [main] DEBUG - Save part 'xl/worksheets/sheet1.xml'
+18:20:57.280 [main] DEBUG - Save part 'xl/worksheets/sheet2.xml'
+18:20:57.281 [main] DEBUG - Save part 'xl/worksheets/sheet3.xml'
+18:20:57.281 [main] DEBUG - Save part 'xl/worksheets/sheet4.xml'
+18:20:57.282 [main] DEBUG - Save part 'xl/worksheets/sheet5.xml'
+18:20:57.282 [main] DEBUG - Save part 'xl/worksheets/sheet6.xml'
+18:20:57.282 [main] DEBUG - Save part 'xl/worksheets/sheet7.xml'
+18:20:57.282 [main] DEBUG - Save part 'xl/worksheets/sheet8.xml'
+18:20:57.285 [main] DEBUG - Save part 'xl/worksheets/sheet9.xml'
+18:21:03.993 [main] INFO  - Got to products section --> click on Car Insurance
+>>>>>>> f0c34a03f545fd4895d7ac4f0eb3d06b9dea43c2
