@@ -1,107 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-07-10T12:02:23 IST" name="Suite" finished-at="2025-07-10T12:03:39 IST" duration-ms="76312">
+  <suite started-at="2025-07-11T12:02:15 IST" name="Suite" finished-at="2025-07-11T12:02:30 IST" duration-ms="14294">
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@3047254d]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2025-07-10T12:02:23 IST" name="ChromeTest" finished-at="2025-07-10T12:03:39 IST" duration-ms="76312">
+    <test started-at="2025-07-11T12:02:15 IST" name="ChromeTest" finished-at="2025-07-11T12:02:30 IST" duration-ms="14294">
       <class name="testRunner.TestNGTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" started-at="2025-07-10T12:02:23 IST" name="setUpClass" finished-at="2025-07-10T12:02:24 IST" duration-ms="628" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestNGTestRunner@3047254d]" started-at="2025-07-11T12:02:15 IST" name="setUpClass" finished-at="2025-07-11T12:02:17 IST" duration-ms="1380" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@33ed6546]]>
+                <![CDATA[org.testng.TestRunner@1d63f6be]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" started-at="2025-07-10T12:02:24 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-10T12:02:47 IST" duration-ms="23028" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@3047254d]" started-at="2025-07-11T12:02:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-11T12:02:30 IST" duration-ms="12799" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA["Retrieve and use Savings Calculator"]]>
+                <![CDATA["Get cashless claim process and documents for Travel Insurance"]]>
               </value>
             </param>
             <param index="1">
               <value>
-                <![CDATA["Explore and Use Calculators on Policybazaar"]]>
+                <![CDATA["Retrieve Travel Insurance Claim Process and Required Documents"]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" started-at="2025-07-10T12:02:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-10T12:03:03 IST" duration-ms="15712" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Get the car Insurance Error message with Invalid phone number or Email"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["PolicyBazar Car Insurance"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" started-at="2025-07-10T12:03:03 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-10T12:03:16 IST" duration-ms="12912" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify navigation to Contact Us page and retrieve state list"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Contact Us Page Validation and State List Retrieval"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" started-at="2025-07-10T12:03:16 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-10T12:03:26 IST" duration-ms="10390" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Retrieve Health Insurance menu items"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Get the Health Insurance List"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" started-at="2025-07-10T12:03:26 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-07-10T12:03:39 IST" duration-ms="13515" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Get the number of listed partners"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Retrieve Partner Count from Policybazaar Homepage"]]>
-              </value>
-            </param>
-          </params>
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestNGTestRunner@33cbfa57]" started-at="2025-07-10T12:03:39 IST" name="tearDownClass" finished-at="2025-07-10T12:03:39 IST" duration-ms="9" status="PASS">
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestNGTestRunner@3047254d]" started-at="2025-07-11T12:02:30 IST" name="tearDownClass" finished-at="2025-07-11T12:02:30 IST" duration-ms="34" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->

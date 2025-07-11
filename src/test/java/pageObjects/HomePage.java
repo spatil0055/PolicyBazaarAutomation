@@ -39,6 +39,14 @@ public class HomePage extends BasePage {
 	@FindBy(xpath="//div[@class='ruby-row']/div[3]/ul/li")
 	List<WebElement> healthOptions; 
 	
+	@FindBy(xpath="//div[@class='link-section']/div[3]/ul/li[5]/a")
+	WebElement awardSection; 
+	
+	@FindBy(xpath="//div[@class='ruby-menu-demo-header ']/div/ul/li[4]/a")
+	WebElement claimInfo;
+	
+	@FindBy(xpath="//div[@class='ruby-menu-demo-header ']/div/ul/li[4]/ul/li[3]")
+	WebElement claimSection;
 
 	public void clickViewAllCalculators() {
 		js.executeScript("arguments[0].scrollIntoView(true);", viewAllCalculators);
@@ -111,4 +119,20 @@ public class HomePage extends BasePage {
 		return textList.size();
 
 	}
+	
+	//SAKSHAM	
+		public void clickAwardSection() {
+			js.executeScript("arguments[0].scrollIntoView(true);", awardSection);
+		    js.executeScript("arguments[0].click()", awardSection);
+			System.out.println("Clicked on Award Link.");
+		}
+		
+		public void hoverClaimSection() {
+			action.moveToElement(claimInfo).perform();
+		}
+		
+		public void clickClaimSection() {
+			claimSection.click();
+		}
+	//SAKSHAM
 }

@@ -9,9 +9,10 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
 //		".//Features/TC_02_CalculatorWorkflow.feature",".//Features/TC_04_ContactUsPage.feature",".//Features/TC_05_HealthInsurance.feature",
 //		".//Features/TC_06_PolicyBazaarPartners.feature",".//Features/TC_03_CarInsurance.feature"
-			features = {".//Features/TC_02_CalculatorWorkflow.feature",".//Features/TC_04_ContactUsPage.feature",".//Features/TC_05_HealthInsurance.feature",
-					".//Features/TC_06_PolicyBazaarPartners.feature",".//Features/TC_03_CarInsurance.feature"},
-			glue = {"stepDefinitions", "hooks"},
+			//features = {".//Features/TC_02_CalculatorWorkflow.feature",".//Features/TC_04_ContactUsPage.feature",".//Features/TC_05_HealthInsurance.feature",
+				//	".//Features/TC_06_PolicyBazaarPartners.feature",".//Features/TC_03_CarInsurance.feature"},
+			features= {".//Features/TC_09_TravelInsuranceClaim.feature"},
+		glue = {"stepDefinitions", "hooks"},
 			plugin = {"pretty",
 					"html:test-output/cucumber-reports.html",
 			        "json:test-output/cucumber.json",
