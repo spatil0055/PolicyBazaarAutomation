@@ -1,7 +1,6 @@
 package factory;
 
 
-import java.io.FileReader;
 import java.net.URL;
 import java.time.Duration;
 import java.util.Properties;
@@ -17,15 +16,17 @@ import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.remote.DesiredCapabilities;
 import org.openqa.selenium.remote.RemoteWebDriver;
 
+import utilities.PropertiesReader;
+
 public class BaseClass {
 	
 	static WebDriver driver;
 	static Properties p;
 	static Logger logger;
-	static String propertiesPath = System.getProperty("user.dir")+"\\src\\test\\resources\\config.properties";
+	
 	
 	public static WebDriver initilizeBrowser(String browser) throws Exception {
-		p = getProperties();
+		p = PropertiesReader.getProperties();
 		String executionEnv = p.getProperty("execution_env");
 //        String browser = p.getProperty("browser").toLowerCase();
         String os = p.getProperty("os").toLowerCase();
@@ -98,13 +99,6 @@ public class BaseClass {
 	
 	public static WebDriver getDriver() {
 		return driver;
-	}
-	
-	public static Properties getProperties() throws Exception {
-		FileReader file = new FileReader(propertiesPath);
-		p = new Properties();
-		p.load(file);
-		return p;
 	}
 	
 	public static Logger getLogger() {
