@@ -10,7 +10,7 @@ import utilities.AllureReportOpener;
 @CucumberOptions(
 //		".//src//test//resources//Features/TC_02_CalculatorWorkflow.feature",".//src//test//resources//Features/TC_04_ContactUsPage.feature",".//src//test//resources//Features/TC_05_HealthInsurance.feature",
 //		".//src//test//resources//Features/TC_06_PolicyBazaarPartners.feature",".//src//test//resources//Features/TC_03_CarInsurance.feature",".//src//test//resources//Features/TC_08_TermInsurance.feature",".//src//test//resources//Features/TC_07_SignIn.feature
-		features = { ".//src//test//resources//Features/TC_06_PolicyBazaarPartners.feature" },
+		features = { ".//src//test//resources//Features/" },
 
 		glue = { "stepDefinitions", "hooks" }, 
 		plugin = { "pretty", "html:target/cucumber-reports/cucumber-reports.html",

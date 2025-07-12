@@ -1,12 +1,15 @@
 package pageObjects;
 
+import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
+import org.openqa.selenium.support.ui.WebDriverWait;
 
 import utilities.WaitUtils;
 
@@ -56,6 +59,9 @@ public class HomePage extends BasePage {
 	
 	@FindBy(xpath="//div[@class='policywarp']/div[2]/div/ul/li[8]/a")
 	WebElement signInBtn;
+	
+	@FindBy(xpath="//div[@class='follows']//ul//li[4]/a")
+	WebElement socialClass;
 
 	public void clickViewAllCalculators() {
 		js.executeScript("arguments[0].scrollIntoView(true);", viewAllCalculators);
@@ -90,7 +96,7 @@ public class HomePage extends BasePage {
 	}
 
 	public void scrollToBottom() {
-		js.executeScript("window.scrollTo(0, document.body.scrollHeight);");
+		js.executeScript("arguments[0].scrollIntoView(true);", socialClass);	
 		System.out.println("Scrolled to bottom of the page.");
 	}
 
@@ -169,4 +175,31 @@ public class HomePage extends BasePage {
 			signInBtn.click();
 		}
 	//SAKSHAM
+		
+		public void clickOnYtIcon() {
+			WaitUtils.waitForVisibility(driver, socialClass, 10);
+			js.executeScript("arguments[0].click()", socialClass);
+			
+		}
+		
+		public void switchToYtPage() {
+			String curWin=driver.getWindowHandle();
+			 Set<String> windHandles=driver.getWindowHandles();
+		     for(String ele:windHandles) {
+		    	 if(!ele.equals(curWin)) {
+		    		 driver.switchTo().window(ele);
+		    	 }
+		     }
+		}
+		
+		public boolean isCorrectChannel() {
+		     WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+
+			 wait.until(dummydriver->!dummydriver.getTitle().isEmpty());//Thread.sleep(5000);
+		     boolean Status=false;
+		     if(driver.getTitle().equals("Policybazaar - YouTube")) {
+		    	 Status=true;
+		     }
+		     return Status;
+		}
 }
