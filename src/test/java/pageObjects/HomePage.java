@@ -177,7 +177,9 @@ public class HomePage extends BasePage {
 	//SAKSHAM
 		
 		public void clickOnYtIcon() {
-			socialClass.click();
+			WaitUtils.waitForVisibility(driver, socialClass, 10);
+			js.executeScript("arguments[0].click()", socialClass);
+			
 		}
 		
 		public void switchToYtPage() {
