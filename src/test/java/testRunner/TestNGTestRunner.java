@@ -7,7 +7,7 @@ import io.cucumber.testng.CucumberOptions;
 @CucumberOptions(
 //		".//Features/TC_02_CalculatorWorkflow.feature",".//Features/TC_04_ContactUsPage.feature",".//Features/TC_05_HealthInsurance.feature",
 //		".//Features/TC_06_PolicyBazaarPartners.feature",".//Features/TC_03_CarInsurance.feature",".//Features/TC_08_TermInsurance.feature",".//Features/TC_07_SignIn.feature
-		features = { ".//Features/TC_01_Awards.feature",".//Features/TC_02_CalculatorWorkflow.feature",".//Features/TC_03_CarInsurance.feature"
+		features = { ".//Features/TC_06_PolicyBazaarPartners.feature"
 				},
 
 		glue = { "stepDefinitions", "hooks" }, 
