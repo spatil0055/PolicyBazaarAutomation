@@ -22,7 +22,7 @@ public class Hooks {
 	@Before
 	public void setup(Scenario scenario) throws Exception {
 		String browser = Reporter.getCurrentTestResult().getTestContext().getCurrentXmlTest().getParameter("browser");
-	
+
 		driver = BaseClass.initilizeBrowser(browser);
 		properties = PropertiesReader.getProperties();
 
@@ -30,41 +30,40 @@ public class Hooks {
 
 		driver.get(baseUrl);
 		// Retry only for scenarios tagged with @Retry
-        if (scenario.getSourceTagNames().contains("@Retry")) {
-            retryScenario(() -> {
-                // Any setup logic here if needed
-            }, 2); // Retries before scenario starts
-        }
+		if (scenario.getSourceTagNames().contains("@Retry")) {
+			retryScenario(() -> {
+				// Any setup logic here if needed
+			}, 2); // Retries before scenario starts
+		}
 
 	}
 
 	@After
 	public void tearDown(Scenario scenario) {
-		if(scenario.isFailed())
-    	{
-    		byte[] screenshot=((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
-    		Allure.addAttachment("Screenshot on Failure", new ByteArrayInputStream(screenshot));
-    	}
-		driver.quit();
+		if (scenario.isFailed()) {
+			byte[] screenshot = ((TakesScreenshot) driver).getScreenshotAs(OutputType.BYTES);
+			Allure.addAttachment("Screenshot on Failure", new ByteArrayInputStream(screenshot));
+		}
+		if (driver != null)
+			driver.quit();
 
 	}
-	
-//	Retry logic
-    public static void retryScenario(Runnable runnable, int maxRetries) {
-        int attempt = 0;
-        while (attempt <= maxRetries) {
-            try {
-                runnable.run();
-                return;
-            } catch (Exception e) {
-                attempt++;
-                System.out.println("🔁 Scenario retry #" + attempt + ": " + e.getMessage());
-                if (attempt > maxRetries) {
-                    throw new RuntimeException("❌ Scenario setup failed after " + maxRetries + " retries", e);
-                }
-            }
-        }
-    }
 
+//	Retry logic
+	public static void retryScenario(Runnable runnable, int maxRetries) {
+		int attempt = 0;
+		while (attempt <= maxRetries) {
+			try {
+				runnable.run();
+				return;
+			} catch (Exception e) {
+				attempt++;
+				System.out.println("🔁 Scenario retry #" + attempt + ": " + e.getMessage());
+				if (attempt > maxRetries) {
+					throw new RuntimeException("❌ Scenario setup failed after " + maxRetries + " retries", e);
+				}
+			}
+		}
+	}
 
 }
