@@ -68,7 +68,7 @@ The goal of this hackathon was to automate key user interactions on the **Policy
 
 ### Framework Structure
 
-![Framework](/FrameworkArchitecture.png)
+![Framework](/Framework.png)
 
 - **Modular Page Object Model (POM)** for UI elements.
 - **Reusable Utility Classes** for WebDriver setup, actions, waits, and data handling.
