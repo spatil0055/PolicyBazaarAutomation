@@ -40,7 +40,8 @@ public class CarInsurancePage extends BasePage {
 	WebElement errMsg;
 
 	
-	public void continueWithouCarNumber() {
+	public void continueWithouCarNumber() throws InterruptedException {
+		Thread.sleep(2000);		
 		System.out.println("On the Car Insurance page");
 		WaitUtils.waitForClickability(driver,clickHere,10);
 		js.executeScript("arguments[0].scrollIntoView(false)",clickHere);

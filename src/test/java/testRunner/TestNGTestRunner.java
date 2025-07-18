@@ -12,7 +12,7 @@ import utilities.SSLBypass;
 @CucumberOptions(
 //		".//src//test//resources//Features/TC_01_Awards.feature",".//src//test//resources//Features/TC_02_CalculatorWorkflow.feature",".//src//test//resources//Features/TC_04_ContactUsPage.feature",
 //		".//src//test//resources//Features/TC_05_HealthInsurance.feature",".//src//test//resources//Features/TC_06_PolicyBazaarPartners.feature"
-		features = {".//src//test//resources//Features/TC_01_Awards.feature" },
+		features = {".//src//test//resources//Features/" },
 
 		glue = { "stepDefinitions", "hooks"}, 
 		plugin = { "pretty", "html:target/cucumber-reports/cucumber-report.html",

@@ -28,7 +28,7 @@ public class CarInsuranceWorkflow  {
 	}
 
 	@When("User proceed without entering a car number")
-	public void user_proceed_without_entering_a_car_number() {
+	public void user_proceed_without_entering_a_car_number() throws InterruptedException {
 		carInsuranceObject = new CarInsurancePage(BaseClass.getDriver());
 		carInsuranceObject.continueWithouCarNumber();
 	}
