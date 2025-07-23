@@ -29,12 +29,7 @@ public class Hooks {
 		String baseUrl = properties.getProperty("appURL");
 
 		driver.get(baseUrl);
-		// Retry only for scenarios tagged with @Retry
-		if (scenario.getSourceTagNames().contains("@Retry")) {
-			retryScenario(() -> {
-				// Any setup logic here if needed
-			}, 2); // Retries before scenario starts
-		}
+	
 
 	}
 
@@ -49,21 +44,6 @@ public class Hooks {
 
 	}
 
-//	Retry logic
-	public static void retryScenario(Runnable runnable, int maxRetries) {
-		int attempt = 0;
-		while (attempt <= maxRetries) {
-			try {
-				runnable.run();
-				return;
-			} catch (Exception e) {
-				attempt++;
-				System.out.println("🔁 Scenario retry #" + attempt + ": " + e.getMessage());
-				if (attempt > maxRetries) {
-					throw new RuntimeException("❌ Scenario setup failed after " + maxRetries + " retries", e);
-				}
-			}
-		}
-	}
+
 
 }
